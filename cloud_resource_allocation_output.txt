@@ -1,0 +1,8 @@
+Final Allocation:
+User U1 -> Resource R2 : 7 units
+User U2 -> Resource R2 : 1 units
+User U2 -> Resource R1 : 9 units
+User U3 -> Resource R1 : 1 units
+User U3 -> Resource R3 : 4 units
+
+Total Cost: 102
